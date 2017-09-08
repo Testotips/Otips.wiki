@@ -1,3 +1,3 @@
-# Command
+[httpsリポジトリのoriginをsshに変更する](https://www.walbrix.com/jp/blog/2013-11-github-https-ssh.html)
 
-git remote set-url origin git@github.com:Testotips/test.wiki.git
+[commitのAuthorとかcommitterを変更する](http://tweeeety.hateblo.jp/entry/2015/03/10/211100)
