@@ -1,6 +1,10 @@
 # Contents of Our Wiki
 
-## [Git](https://github.com/Testotips/Otips/wiki/Git_command)
+## [fortran](https://github.com/Testotips/Otips/wiki/fortran)
+
+## [Git](https://github.com/Testotips/Otips/wiki/Git)
+
+## [gnuplot](https://github.com/Testotips/Otips/wiki/gnuplot)
 
 ## [Linux](https://github.com/Testotips/Otips/wiki/Linux)
 
