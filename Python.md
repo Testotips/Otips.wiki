@@ -1,3 +1,9 @@
+# General
+
+[pep8に準拠しよう(Hang on)](https://www.theuselesswebindex.com/error/)
+
+[Transforming code into Beautiful](https://speakerdeck.com/pyconslides/transforming-code-into-beautiful-idiomatic-python-by-raymond-hettinger-1)
+
 # Module
 
 ### Numpy
