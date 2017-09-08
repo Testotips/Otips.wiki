@@ -17,7 +17,7 @@
 
 [cygwinでのAnacondaパスの切り方(Hang on)](https://www.theuselesswebindex.com/error/)  
 >* コマンドの参照先を`cygwin`ではなく`Anaconda`にする。
->* `deactivate`したときにcygwin上のパスがwin形式のパスに変わってしまう問題。
+>* `deactivate`したときに`cygwin`上のパスがwin形式のパスに変わってしまう問題。
 
 ### Jupyter Notebook
 [Running a notebook server](http://jupyter-notebook.readthedocs.io/en/latest/public_server.html#using-lets-encrypt)  
