@@ -1,5 +1,7 @@
 # General
 
+[Python tutorial)](http://docs.python.jp/3.6/tutorial/)
+
 [pep8に準拠しよう(Hang on)](https://www.theuselesswebindex.com/error/)
 
 [Transforming code into Beautiful](https://speakerdeck.com/pyconslides/transforming-code-into-beautiful-idiomatic-python-by-raymond-hettinger-1)
