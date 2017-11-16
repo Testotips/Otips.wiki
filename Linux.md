@@ -15,8 +15,11 @@
 
 Windows PCでいう”エクスプローラー(GUI)”やコマンドプロンプトの”cmd.exe(CUI)”に近いシステム．
 いわゆる”シェル”の一種．
+
 [“応用力”をつけるためのLinux再入門（3）：LinuxのCUIとGUI、デスクトップ環境を理解しよう ](http://www.atmarkit.co.jp/ait/articles/1602/19/news025.html)
+
 [“応用力”をつけるためのLinux再入門（4）：Linuxのシェルとコマンドプロンプトを理解しよう](http://www.atmarkit.co.jp/ait/articles/1603/02/news016.html)
+
 
 以下，コードをコンパイルしたり実行したりする上でのお役立ち情報など．
 
@@ -36,6 +39,7 @@ Windows PCでいう”エクスプローラー(GUI)”やコマンドプロン�
 ## Xming
 
 Xmingのインストール方法と使い方．
+
 (Preparing)
 
 ## Cygwin
@@ -49,4 +53,5 @@ Xmingのインストール方法と使い方．
 # Text editor
 
 おまけコラム．環境構築はほどほどに．
+
 (Preparing)
